@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RDT — GPS Olmadan Konum Belirleyen Yerli Manyetik Navigasyon</title>
+  <meta name="description" content="RDT (Research Development Technology) — Rize merkezli savunma teknolojisi girişimi. GPS olmadan konum belirleyen yerli yapay zeka destekli manyetik navigasyon teknolojisi. TEKNOFEST Girişim Programı 2026." />
+  <meta name="theme-color" content="#0E1B2C" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RDT — Yerli Manyetik Navigasyon" />
+  <meta property="og:description" content="GPS olmadan konum belirleyen yerli yapay zeka destekli manyetik navigasyon. TEKNOFEST Girişim Programı 2026." />
+  <meta property="og:image" content="assets/logo.png" />
+  <meta property="og:locale" content="tr_TR" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RDT — Yerli Manyetik Navigasyon" />
+  <meta name="twitter:description" content="GPS olmadan konum belirleyen yerli yapay zeka destekli manyetik navigasyon." />
+  <meta name="twitter:image" content="assets/logo.png" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230E1B2C'/%3E%3Ctext x='50' y='62' font-family='Arial,sans-serif' font-weight='700' font-size='32' fill='%23FFFFFF' text-anchor='middle'%3ERDT%3C/text%3E%3Cpath d='M50 76 L50 84 M46 80 L50 84 L54 80' stroke='%23C17D2B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="shortcut icon" href="assets/favicon.ico" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#hero" aria-label="RDT ana sayfa">
+        <img src="assets/logo.png" alt="RDT logosu" width="36" height="36" fetchpriority="high" />
+        <span class="nav__brand-text">RDT</span>
+      </a>
+      <nav class="nav__links" aria-label="Ana menü">
+        <a href="#problem">Problem</a>
+        <a href="#cozum">Çözüm</a>
+        <a href="#teknoloji">Teknoloji</a>
+        <a href="#ekip">Ekip</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO -->
+    <section id="hero" class="hero" aria-label="Giriş">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <img class="hero__logo" src="assets/logo.png" alt="RDT — Research Development Technology logosu" width="200" height="200" fetchpriority="high" />
+          <h1 class="hero__title">
+            GPS Olmadan Konum Belirleyen<br />
+            <span class="accent">Yerli Yapay Zeka Destekli</span><br />
+            Manyetik Navigasyon
+          </h1>
+          <a class="btn btn--primary" href="#problem">
+            Detayları Gör
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <svg class="field-svg" viewBox="-200 -200 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="dipoleGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#C17D2B" stop-opacity="0.5" />
+                <stop offset="60%" stop-color="#C17D2B" stop-opacity="0.05" />
+                <stop offset="100%" stop-color="#C17D2B" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <circle cx="0" cy="0" r="180" fill="url(#dipoleGlow)" />
+
+            <g class="field-lines" stroke="#C17D2B" fill="none" stroke-width="1.2">
+              <ellipse cx="0" cy="0" rx="40" ry="80" opacity="0.85" />
+              <ellipse cx="0" cy="0" rx="65" ry="120" opacity="0.7" />
+              <ellipse cx="0" cy="0" rx="90" ry="155" opacity="0.55" />
+              <ellipse cx="0" cy="0" rx="115" ry="180" opacity="0.4" />
+              <ellipse cx="0" cy="0" rx="140" ry="195" opacity="0.25" />
+            </g>
+
+            <g class="field-lines field-lines--rot" stroke="#FFFFFF" fill="none" stroke-width="0.8" opacity="0.4">
+              <ellipse cx="0" cy="0" rx="50" ry="100" />
+              <ellipse cx="0" cy="0" rx="80" ry="140" />
+              <ellipse cx="0" cy="0" rx="110" ry="170" />
+            </g>
+
+            <line x1="0" y1="-30" x2="0" y2="30" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+            <circle cx="0" cy="-30" r="6" fill="#C17D2B" />
+            <circle cx="0" cy="30" r="6" fill="#FFFFFF" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROBLEM -->
+    <section id="problem" class="section section--problem">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">GPS Bağımlılığı Artık Operasyonel Tehdit</h2>
+          <p class="section__subtitle">Saha verisi teorik değil — sahada yaşandı</p>
+        </header>
+
+        <div class="stats">
+          <article class="stat reveal">
+            <div class="stat__number">580.000+</div>
+            <div class="stat__label">GPS girişim olayı</div>
+            <div class="stat__source">2022'den bu yana (NATO)</div>
+          </article>
+          <article class="stat reveal">
+            <div class="stat__number">%80+</div>
+            <div class="stat__label">İHA kayıp oranı</div>
+            <div class="stat__source">EH ortamında GPS bağımlı platformlarda</div>
+          </article>
+          <article class="stat reveal">
+            <div class="stat__number">3 kıta</div>
+            <div class="stat__label">Aktif GPS jamming bölgesi</div>
+            <div class="stat__source">Ukrayna, Ortadoğu, Karadeniz</div>
+          </article>
+        </div>
+
+        <p class="prose reveal">
+          SSB Ocak 2025'te manyetometre tabanlı navigasyon projesi imzaladı — büyük platform ve denizaltı için. Küçük quadrotor segmenti hiçbir yerli projede yer almıyor. RDT bu boşluğu kapatıyor: pasif manyetik — ışık, RF ve GNSS bağımsız.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. ÇÖZÜM -->
+    <section id="cozum" class="section section--solution">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">RDT Navigasyon Modülü</h2>
+          <p class="section__subtitle">Kompakt, pasif, yapay zeka destekli</p>
+        </header>
+
+        <div class="solution__split">
+          <div class="solution__hero reveal">
+            <p class="solution__hero-line">GPS olmadan<br />konum belirler.</p>
+          </div>
+
+          <ul class="solution__list">
+            <li class="solution__item reveal">
+              <span class="solution__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              Kompakt fluxgate manyetometre + IMU + gömülü işlemci
+            </li>
+            <li class="solution__item reveal">
+              <span class="solution__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h2l2-7 4 14 3-7h2M17 12h4"/></svg>
+              </span>
+              Yapay zeka motor gürültüsünü temizler, temiz manyetik sinyal kalır
+            </li>
+            <li class="solution__item reveal">
+              <span class="solution__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              Manyetik harita ile eşleştirerek konum hesaplar — GPS olmadan
+            </li>
+            <li class="solution__item reveal">
+              <span class="solution__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M2 9h2M2 15h2M20 9h2M20 15h2M9 2v2M15 2v2M9 20v2M15 20v2"/></svg>
+              </span>
+              Tamamen İHA üzerinde: bulut yok, ağ yok, RF yok
+            </li>
+          </ul>
+        </div>
+
+        <div class="components">
+          <article class="component reveal">
+            <h3 class="component__title">Sensör</h3>
+            <p>Kompakt fluxgate — &lt;5 nT hassasiyet</p>
+          </article>
+          <article class="component reveal">
+            <h3 class="component__title">İşlemci</h3>
+            <p>Raspberry Pi 5 / Jetson Orin Nano</p>
+          </article>
+          <article class="component reveal">
+            <h3 class="component__title">Algoritma</h3>
+            <p>QMN-TCN + Adaptif Parçacık Filtresi</p>
+          </article>
+          <article class="component reveal">
+            <h3 class="component__title">Ortam</h3>
+            <p>Gece / Sis / EH — ışık bağımsız</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TEKNİK MİMARİ -->
+    <section id="teknoloji" class="section section--tech">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Teknik Mimari: QMN-TCN</h2>
+          <p class="section__subtitle">5 katman — tamamen İHA üzerinde, gerçek zamanlı</p>
+        </header>
+
+        <div class="layers">
+          <article class="layer reveal">
+            <div class="layer__badge">K1</div>
+            <h3 class="layer__title">QMN Fizik Modeli</h3>
+            <p>ESC eRPM → rotor açısı → dönen dipol modeli. Deterministik motor gürültüsü tahmini.</p>
+          </article>
+          <article class="layer reveal">
+            <div class="layer__badge">K2</div>
+            <h3 class="layer__title">TCN Artık Öğrenimi</h3>
+            <p>11 girdi, dilated causal convolution. QMN'nin yakalayamadığı doğrusal olmayan artığı öğrenir. Gerçek zamanlı, paralel.</p>
+          </article>
+          <article class="layer reveal">
+            <div class="layer__badge">K3</div>
+            <h3 class="layer__title">Kompanzasyon</h3>
+            <p>B_clean = B_raw − B_QMN − B_residual − B_IGRF14 − B_diurnal. Tüm gürültü kaynakları ayrı ayrı ele alınır.</p>
+          </article>
+          <article class="layer reveal">
+            <div class="layer__badge">K4</div>
+            <h3 class="layer__title">Adaptif Parçacık Filtresi</h3>
+            <p>Durum vektörü bias dahil. EMAG2v3 + MTA katmanı.</p>
+          </article>
+          <article class="layer reveal">
+            <div class="layer__badge">K5</div>
+            <h3 class="layer__title">Edge Computing</h3>
+            <p>Raspberry Pi 5 / Jetson Orin. Bulut yok, ağ bağımsız. &lt;50ms güncelleme hedefi.</p>
+          </article>
+        </div>
+
+        <p class="note reveal">
+          <strong>Özgünlük:</strong> ESC eRPM + QMN fizik modeli + TCN + adaptif bias PF + navigasyon kombinasyonu quadrotor ölçeğinde literatürde yok.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. NEDEN ŞİMDİ -->
+    <section id="neden-simdi" class="section section--why">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Neden Şimdi?</h2>
+          <p class="section__subtitle">Üç bağımsız trend aynı anda olgunlaşıyor</p>
+        </header>
+
+        <div class="why">
+          <article class="why__card reveal">
+            <div class="why__num">01</div>
+            <h3 class="why__title">Talep Kanıtlandı</h3>
+            <p>NATO raporları 2022'den bu yana 580.000+ GPS girişim olayı raporladı. Elektronik harp standart muharebe alanı gerçeği oldu.</p>
+          </article>
+          <article class="why__card reveal">
+            <div class="why__num">02</div>
+            <h3 class="why__title">SSB Boşluğu Açık Bıraktı</h3>
+            <p>SSB Ocak 2025'te manyetometre navigasyon projesi imzaladı — büyük platform için. Küçük quadrotor segmentinde hiçbir yerli proje yok.</p>
+          </article>
+          <article class="why__card reveal">
+            <div class="why__num">03</div>
+            <h3 class="why__title">Ekosistem Hazır</h3>
+            <p>T3/TEKNOFEST savunma odaklı girişimleri besliyor. TÜBİTAK 1507 erişilebilir. Bu destek altyapısı üç yıl önce yoktu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EKİP -->
+    <section id="ekip" class="section section--team">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">Ekip</h2>
+          <p class="section__subtitle">TEKNOFEST Sürü İHA Finalisti</p>
+        </header>
+
+        <div class="team">
+          <article class="member reveal">
+            <div class="member__role">Co-Founder · Donanım &amp; AR-GE</div>
+            <h3 class="member__name">Kadir Kurtuluş</h3>
+            <p class="member__bio">EEM 4. sınıf · IEEE ELECO 2025 yayını · SAYZEK-ATP konu birincisi · MilSOFT stajı · TÜBİTAK 2209-A yürütücüsü</p>
+            <div class="member__links">
+              <a href="https://linkedin.com/in/kadirkrtls" target="_blank" rel="noopener noreferrer" aria-label="Kadir Kurtuluş LinkedIn profili">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/KadirKrtls" target="_blank" rel="noopener noreferrer" aria-label="Kadir Kurtuluş GitHub profili">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="member reveal">
+            <div class="member__role">Co-Founder · Yazılım &amp; Sistem</div>
+            <h3 class="member__name">Beyzanur Yavuz</h3>
+            <p class="member__bio">Bilgisayar Mühendisliği 2. sınıf · TEKNOFEST 2025 Güvenli Uydu finalisti · TÜRK HK AI Aviation Türkiye 4.</p>
+          </article>
+        </div>
+
+        <p class="advisor reveal">Akademik Danışman: Dr. Öğr. Üyesi Tuğçem Partal — Recep Tayyip Erdoğan Üniversitesi</p>
+
+        <div class="badges reveal">
+          <span class="badge">TEKNOFEST Sürü İHA Finalisti</span>
+          <span class="badge">IEEE ELECO 2025 Yayın</span>
+          <span class="badge">GPS-denied Saha Deneyimi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. İLETİŞİM -->
+    <section id="iletisim" class="section section--contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <h2 class="section__title">İletişim</h2>
+        </header>
+
+        <div class="contact">
+          <div class="contact__info reveal">
+            <a class="contact__row" href="mailto:rdt.tech.tr@gmail.com">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span>
+                <span class="contact__label">E-posta</span>
+                <span class="contact__value">rdt.tech.tr@gmail.com</span>
+              </span>
+            </a>
+
+            <a class="contact__row" href="tel:+905399582586">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span>
+                <span class="contact__label">Telefon</span>
+                <span class="contact__value">+90 539 958 25 86</span>
+              </span>
+            </a>
+
+            <div class="contact__row contact__row--static">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>
+                <span class="contact__label">Konum</span>
+                <span class="contact__value">Rize, Türkiye</span>
+              </span>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contact-form" novalidate>
+            <label class="field">
+              <span class="field__label">İsim</span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label class="field">
+              <span class="field__label">E-posta</span>
+              <input type="email" name="email" required autocomplete="email" />
+            </label>
+            <label class="field">
+              <span class="field__label">Mesaj</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary">Gönder</button>
+            <p class="form__hint" id="form-hint" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__left">
+        © 2026 RDT — Research Development Technology · Rize, Türkiye<br />
+        <span class="footer__sub">TEKNOFEST Girişim Programı 2026</span>
+      </p>
+      <p class="footer__right">T3 Ön Kuluçka Başvurucusu</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

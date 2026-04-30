@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="18" fill="#0E1B2C"/>
+  <text x="50" y="62" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="32" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">RDT</text>
+  <path d="M50 76 L50 84 M46 80 L50 84 L54 80" stroke="#C17D2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
